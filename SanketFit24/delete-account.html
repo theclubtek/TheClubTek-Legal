@@ -10,67 +10,74 @@
 <body>
   <header class="site-header">
     <div class="inner">
-      <span class="brand">TheClubTek</span>
+      <span class="brand">SanketFit24</span>
       <nav class="nav">
         <a href="index.html">Home</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms.html">Terms &amp; Conditions</a>
-        <a href="delete-account.html">Delete Account</a>
+        <a href="delete-account.html" class="current">Delete Account</a>
       </nav>
     </div>
   </header>
 
   <main>
+    <div class="document">
       <h1>Delete Account — SanketFit24</h1>
-      <p class="subtitle">How to delete your account and what happens to your data</p>
+      <p class="subtitle">How to delete your account and what happens to your data.</p>
 
-      <div class="callout">
-        <strong>Who operates the App:</strong> this app is an invite-only SaaS product provided by <strong>TheClubTek</strong> (app.theclubtek@gmail.com). Access is granted only by invite from an existing club administrator or coach; there is no open self-signup and no public/guest access.
-      </div>
-
-
-      <h2>How to delete your account</h2>
+      <h2>How to request deletion</h2>
       <ol>
-        <li><strong>In the App:</strong> open Settings and choose "Delete account", then confirm. This is the fastest method.</li>
-        <li><strong>By email:</strong> if you cannot use the App, email app.theclubtek@gmail.com from your registered mobile number with the account/phone to delete. Requests are handled manually.</li>
+        <li><strong>In the App:</strong> use the in-app Delete Account option and confirm. This is the fastest method where available.</li>
+        <li><strong>By email:</strong> if you cannot use the App, send an email request to <strong>[PRIVACY CONTACT EMAIL]</strong> from your registered mobile number, identifying the account or phone number to delete. Requests are handled manually.</li>
       </ol>
 
-      <h2>What happens when you delete</h2>
+      <p>Do not send your App PIN or password by email.</p>
+
+      <p>The available deletion method depends on the actual App implementation. Verify the screen name and navigation location in your version of the App.</p>
+
+      <h2>What happens after deletion</h2>
       <ul>
-        <li>Your active sessions are revoked immediately, so you will be signed out.</li>
+        <li>Your active sessions are revoked, so you will be signed out.</li>
         <li>Your account is marked as deleted (a soft delete). Your data is not erased instantly.</li>
-        <li>You can <strong>restore</strong> the account with your PIN <strong>within 90 days</strong>.</li>
-        <li>After 90 days, the account is intended to be <strong>permanently deleted</strong>; you would then need to request a new account via an administrator.</li>
+        <li>Access is blocked across devices while the account remains marked deleted.</li>
+        <li>Account data may be retained for legal or security purposes even after the account is marked deleted.</li>
       </ul>
+
+      <h2>Restoration</h2>
+      <p>Whether a deleted account can be restored, the restoration window, and whether restoration requires a PIN, depend on the actual backend implementation.</p>
+
       <div class="review">
-        <strong>Pending implementation (not yet live):</strong>
-        <ul>
-          <li>Automated permanent deletion of accounts after 90 days (including their data).</li>
-          <li>Automated physical deletion/cleanup of photo objects after 30 days.</li>
-        </ul>
-        These are the intended retention/deletion behaviors; the automated purge/cleanup jobs are not yet deployed. Until they are, the current behavior described in each section applies.
+        <strong>Pending implementation (not yet live):</strong> automated permanent deletion of accounts after a defined period. The 90-day restoration window described in earlier versions is an intended policy; it is not presented here as guaranteed automated system behavior unless confirmed in the backend.
       </div>
 
+      <p>After the restoration window (if any), the account is intended to be permanently deleted and you would need to request a new account through SanketFit24 club personnel.</p>
 
-      <h2>What is deleted / retained</h2>
+      <h2>Permanent deletion</h2>
+      <p>The following are distinct:</p>
       <ul>
-        <li><strong>Meal photos:</strong> stop being accessible 30 days after upload (storage limit). Physical storage cleanup is pending (see Privacy Policy).</li>
-        <li><strong>Profile/fitness data:</strong> retained during the 90-day restore window, then intended for permanent deletion.</li>
-        <li><strong>Call-back leads:</strong> separate from your account; administrators can delete them.</li>
+        <li><strong>Account marked as deleted</strong> — the account is no longer active and you cannot sign in.</li>
+        <li><strong>Data no longer accessible to you</strong> — your information is hidden from your account view.</li>
+        <li><strong>Physical deletion from primary storage</strong> — information is removed from the primary database or object storage.</li>
+        <li><strong>Removal from backups</strong> — where applicable, may take longer and is not guaranteed to be immediate.</li>
       </ul>
 
-      <h2>Restore</h2>
-      <p>Within 90 days of deletion, you can restore your account by signing in with your mobile number and App PIN (restoration uses a short-lived session). After 90 days the account is intended to be permanently deleted and cannot be restored.</p>
+      <p>This document does not claim that all information is physically erased automatically unless verified.</p>
 
-      <h2>Questions</h2>
-      <p>TheClubTek — <a href="mailto:app.theclubtek@gmail.com">app.theclubtek@gmail.com</a>, Pune, Maharashtra, India. See the <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</p>
-  </main>
+      <h2>Meal photos</h2>
+      <p>Meal photographs may become inaccessible after a defined period while remaining in object storage pending cleanup. Loss of access is <strong>not</strong> the same as physical deletion. Automated physical photo cleanup is an intended behavior and is presented as pending until confirmed deployed.</p>
 
-  <footer class="site-footer">
-    <div class="inner">
-      <span>&copy; 2026 TheClubTek. All rights reserved.</span>
-      <span>Provided by TheClubTek as an invite-only SaaS platform.</span>
+      <h2>Email requests</h2>
+      <p>Email deletion requests are retained only where operational. To identify and verify your account, include your registered mobile number and the account or phone number to delete. Do not include your App PIN or password.</p>
+
+      <p>See the <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</p>
+
+      <footer class="site-footer">
+        <div class="inner">
+          <span>&copy; 2026 TheClubTek. All rights reserved.</span>
+          <span>SanketFit24 — independent club brand using the TheClubTek platform.</span>
+        </div>
+      </footer>
     </div>
-  </footer>
+  </main>
 </body>
 </html>
